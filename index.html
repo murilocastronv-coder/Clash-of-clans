@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>Eternal Continent Mobile</title>
+    <link rel="stylesheet" href="src/styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="hero-panel">
+        <div class="topbar"><span class="server-dot"></span>Servidor: Blood Castle 01 <span class="online">2.4k online</span></div>
+        <div class="character-stage">
+          <div class="portal"><div class="rune r1"></div><div class="rune r2"></div><div class="rune r3"></div></div>
+          <div class="avatar" id="avatar"><span id="avatarIcon">⚔</span><span class="wings">◆ ◆</span></div>
+        </div>
+        <div class="hero-copy">
+          <p class="eyebrow">MMORPG mobile dark fantasy</p>
+          <h1>Eternal Continent</h1>
+          <p>Explore mapas abertos, evolua equipamentos +15, enfrente bosses globais e dispute Castle Siege em tempo real.</p>
+        </div>
+      </section>
+
+      <section class="control-panel">
+        <div class="profile-card">
+          <div><p class="eyebrow">Classe selecionada</p><h2 id="className">Dark Knight</h2><span id="classSkill">Skill principal: Twisting Slash</span></div>
+          <button id="swapClass">Trocar</button>
+        </div>
+
+        <div class="hud-grid">
+          <div class="hud-card gold"><span>⚡ Level</span><strong id="level">42</strong></div>
+          <div class="hud-card hero-stat"><span>⚔ Poder</span><strong id="power">5.754</strong></div>
+          <div class="hud-card purple"><span>◆ Joias</span><strong>128</strong></div>
+          <div class="hud-card cyan"><span>👥 Guild</span><strong>Codex</strong></div>
+        </div>
+
+        <div class="actions">
+          <button class="primary" id="farmXp">＋ Farmar XP</button>
+          <button>☠ Boss Hunt</button>
+          <button>🗺 Auto Quest</button>
+        </div>
+
+        <div class="zones">
+          <h3>Rotas de evolução</h3>
+          <article class="zone-card"><div><strong>Lorencia</strong><span>Nível 1-25</span></div><p>Spiders, Bulls</p><em>Zen + Jewel of Bless</em></article>
+          <article class="zone-card"><div><strong>Dungeon</strong><span>Nível 26-60</span></div><p>Ghosts, Gorgons</p><em>Set Dragon + Chaos</em></article>
+          <article class="zone-card"><div><strong>Devias</strong><span>Nível 61-120</span></div><p>Yetis, Ice Queen</p><em>Wings materials</em></article>
+          <article class="zone-card"><div><strong>Atlans</strong><span>Nível 121+</span></div><p>Hydras, Lizard Kings</p><em>Ancient fragments</em></article>
+        </div>
+      </section>
+    </main>
+    <script src="src/main.js"></script>
+  </body>
+</html>

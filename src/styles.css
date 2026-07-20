@@ -1,0 +1,31 @@
+:root { color-scheme: dark; font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+* { box-sizing: border-box; }
+body { margin: 0; min-height: 100vh; background: radial-gradient(circle at top, #312e81 0, #111827 38%, #020617 100%); color: #f8fafc; overflow-x: hidden; }
+button { border: 0; color: inherit; font-weight: 800; border-radius: 18px; padding: 14px 16px; background: linear-gradient(135deg, #334155, #111827); box-shadow: inset 0 1px 0 #ffffff22, 0 10px 24px #0008; }
+button:active { transform: translateY(1px) scale(.99); }
+.app-shell { width: min(100%, 980px); min-height: 100vh; margin: 0 auto; padding: max(18px, env(safe-area-inset-top)) 16px 24px; display: grid; gap: 18px; }
+.hero-panel, .control-panel { border: 1px solid #ffffff1a; border-radius: 32px; background: linear-gradient(160deg, #0f172acc, #1e1b4bcc); box-shadow: 0 24px 80px #0009; overflow: hidden; }
+.hero-panel { position: relative; padding: 18px; min-height: 430px; }
+.topbar { display: flex; align-items: center; gap: 8px; font-size: 13px; color: #cbd5e1; }
+.server-dot { width: 10px; height: 10px; border-radius: 99px; background: #22c55e; box-shadow: 0 0 16px #22c55e; }
+.online { margin-left: auto; color: #fde68a; }
+.character-stage { display: grid; place-items: center; min-height: 270px; position: relative; }
+.portal { width: 230px; height: 230px; border-radius: 50%; background: conic-gradient(from 30deg, #fbbf24, #7c3aed, #06b6d4, #fbbf24); filter: drop-shadow(0 0 42px #7c3aed); opacity: .72; animation: spin 14s linear infinite; }
+.rune { position: absolute; inset: 28px; border: 1px dashed #fff8; border-radius: 50%; }
+.r2 { inset: 55px; transform: rotate(22deg); }.r3 { inset: 82px; transform: rotate(-18deg); }
+.avatar { position: absolute; width: 174px; height: 210px; display: grid; place-items: center; color: var(--hero); text-shadow: 0 0 28px var(--hero); background: linear-gradient(#ffffff16, #0005); border: 1px solid #ffffff33; clip-path: polygon(50% 0, 95% 24%, 84% 100%, 16% 100%, 5% 24%); }
+.wings { position: absolute; bottom: 24px; color: #fff; letter-spacing: 26px; transform: translateX(13px); opacity: .8; }
+.hero-copy { position: relative; margin-top: -10px; }
+.eyebrow { color: #facc15; text-transform: uppercase; font-size: 12px; letter-spacing: .16em; font-weight: 900; margin: 0 0 8px; }
+h1 { font-size: clamp(42px, 13vw, 82px); line-height: .88; margin: 0; letter-spacing: -0.08em; }
+h2, h3 { margin: 0; } .hero-copy p:last-child { color: #cbd5e1; font-size: 16px; line-height: 1.55; max-width: 58ch; }
+.control-panel { padding: 16px; display: grid; gap: 16px; }
+.profile-card { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 16px; border-radius: 24px; background: #02061799; }
+.profile-card span, .zone-card span, .zone-card p { color: #94a3b8; }
+.hud-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+.hud-card { --accent: #f43f5e; padding: 14px; min-height: 92px; border-radius: 22px; background: linear-gradient(145deg, #111827, #020617); border: 1px solid color-mix(in srgb, var(--accent), transparent 55%); display: grid; gap: 5px; }
+.gold { --accent: #facc15; }.hero-stat { --accent: #f43f5e; }.purple { --accent: #a78bfa; }.cyan { --accent: #22d3ee; }.hud-card span { color: #94a3b8; font-size: 13px; }.hud-card strong { font-size: 22px; }
+.actions { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }.actions button { display: flex; align-items: center; justify-content: center; gap: 8px; }.actions .primary { grid-column: 1 / -1; background: linear-gradient(135deg, #f97316, #be123c); }
+.zones { display: grid; gap: 10px; }.zone-card { display: grid; grid-template-columns: 1fr; gap: 6px; padding: 14px; border-radius: 20px; background: #0f172a99; border: 1px solid #ffffff12; }.zone-card div { display: flex; justify-content: space-between; gap: 10px; }.zone-card p, .zone-card em { margin: 0; }.zone-card em { color: #fde68a; font-style: normal; font-size: 13px; }
+@media (min-width: 820px) { .app-shell { grid-template-columns: .95fr 1.05fr; align-items: center; } .hero-panel { min-height: 680px; display: flex; flex-direction: column; justify-content: space-between; } .control-panel { max-height: 680px; overflow: auto; } }
+@keyframes spin { to { transform: rotate(360deg); } }
